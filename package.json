@@ -1,0 +1,36 @@
+{
+  "name": "@cccccccccc333/pi-execute-python",
+  "version": "1.0.0",
+  "description": "Pi extension for safe Python code execution on Windows — eliminates shell quoting hell and encoding hell",
+  "author": "CCCCCCCCCC333",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "pi",
+    "pi-package",
+    "pi-extension",
+    "python",
+    "execute",
+    "windows",
+    "utf-8",
+    "encoding"
+  ],
+  "files": [
+    "src/**/*.ts",
+    "design/**/*.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": ">=0.50.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CCCCCCCCCC333/pi-execute-python.git"
+  }
+}
