@@ -1,5 +1,10 @@
 # execute_python — Pi 扩展
 
+> ⚠️ **归档声明（2026-06-26）**  
+> 此插件已无实际使用价值。当初为解决 Windows 下 Python 执行的"引号地狱"和"编码地狱"而写，现因环境切换为 Git Bash + 系统级 `PYTHONIOENCODING=utf-8` 环境变量，问题已从根源解决。保留此仓库作为**小白第一次 vibe coding 的成果存档**，不做后续维护。  
+> —— [CCCCCCCCCC333](https://github.com/CCCCCCCCCC333)
+
+
 为 [Pi Coding Agent](https://github.com/earendil-works/pi-coding-agent) 提供安全的 Python 代码执行能力。根除 Windows 环境下 Python 执行的**引号地狱**和**编码地狱**两大核心痛点。
 
 ## 背景
